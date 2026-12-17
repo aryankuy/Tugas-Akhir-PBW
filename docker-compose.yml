@@ -6,6 +6,9 @@ services:
     ports:
       - "8080:80"
     volumes:
-      - ./writable:/var/www/html/writable
+      - ci4_writable:/var/www/html/writable
     environment:
       - CI_ENVIRONMENT=production
+
+volumes:
+  ci4_writable:
