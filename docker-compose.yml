@@ -4,7 +4,7 @@ services:
     container_name: simau-app
     restart: unless-stopped
     ports:
-      - "8080:80"
+      - "8085:80"
     volumes:
       - ci4_writable:/var/www/html/writable
     environment:
