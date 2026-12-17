@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    container_name: simau-app
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    volumes:
+      - ./writable:/var/www/html/writable
+    environment:
+      - CI_ENVIRONMENT=production
